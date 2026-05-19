@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tab Out</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="header-left">
+        <h1>Tab Out</h1>
+        <span id="tab-count" class="badge"></span>
+      </div>
+      <div class="header-actions">
+        <button id="btn-close-duplicates" class="btn btn-danger" disabled>
+          Close Duplicates
+          <span id="duplicate-count" class="badge badge-white"></span>
+        </button>
+        <button id="btn-close-selected" class="btn btn-secondary" disabled>
+          Close Selected
+        </button>
+      </div>
+    </header>
+
+    <div id="filter-bar">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search tabs..."
+        autocomplete="off"
+      />
+      <label class="toggle-label">
+        <input type="checkbox" id="show-duplicates-only" />
+        Duplicates only
+      </label>
+      <button id="btn-toggle-all" class="btn btn-ghost btn-toggle-all">Collapse All</button>
+    </div>
+
+    <div id="summary-bar" class="hidden">
+      <span id="summary-text"></span>
+    </div>
+
+    <ul id="tab-list"></ul>
+
+    <div id="undo-toast" class="hidden">
+      <span id="undo-toast-msg"></span>
+      <button id="btn-undo">Undo</button>
+    </div>
+
+    <footer>
+      <button id="btn-select-all" class="btn btn-ghost">Select All</button>
+      <button id="btn-select-duplicates" class="btn btn-ghost">Select Duplicates</button>
+      <button id="btn-deselect-all" class="btn btn-ghost">Deselect All</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

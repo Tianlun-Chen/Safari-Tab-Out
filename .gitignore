@@ -1,0 +1,16 @@
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+.Rhistory
+
+# Build output
+build/
+DerivedData/
+
+# Local utility scripts
+generate_icon.py
+PROJECT_CONTEXT.md

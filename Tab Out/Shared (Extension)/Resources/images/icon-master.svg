@@ -1,0 +1,29 @@
+<svg width="1024" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A8AFF"/>
+      <stop offset="100%" stop-color="#6C3FF5"/>
+    </linearGradient>
+    <!-- Inner glow / depth layer -->
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="white" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <!-- Subtle top shine for depth -->
+  <rect width="1024" height="1024" rx="224" fill="url(#shine)"/>
+
+  <!-- Browser tab: handle (top-left protrusion) -->
+  <path d="M164,368 L164,258 C164,237 181,220 202,220 L448,220 C471,220 486,238 492,258 L510,368 Z"
+        fill="white" opacity="0.97"/>
+
+  <!-- Browser tab: main body -->
+  <rect x="164" y="368" width="696" height="432" rx="30" fill="white" opacity="0.97"/>
+
+  <!-- Checkmark inside the tab body -->
+  <path d="M308,578 L448,708 L730,400"
+        stroke="url(#bg)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
