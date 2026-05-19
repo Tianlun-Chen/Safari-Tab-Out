@@ -2,7 +2,7 @@
 
 A Safari browser extension for managing and cleaning up your tabs.
 
-![Safari Extension](Tab%20Out/Shared%20(Extension)/Resources/images/icon-128.png)
+<img src="Tab Out/Shared (Extension)/Resources/images/icon-128.png" width="64" alt="Tab Out icon" />
 
 ## Features
 
